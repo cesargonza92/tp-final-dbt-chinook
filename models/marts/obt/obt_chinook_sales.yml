@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: obt_chinook_sales
+    description: "One Big Table de ventas Chinook con grano invoice_line_id"
+
+    columns:
+      - name: invoice_line_id
+        description: "Identificador único de la línea de factura (grain)"
+        tests:
+          - not_null
+          - unique
+
+      - name: invoice_id
+        tests:
+          - not_null
+
+      - name: customer_id
+        tests:
+          - not_null
+
+      - name: track_id
+        tests:
+          - not_null
+
+      - name: line_total
+        description: "Cantidad * precio unitario"
+        tests:
+          - not_null

@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: chinook
+    schema: main
+    tables:
+      - name: Customer
+      - name: Invoice
+      - name: InvoiceLine
+      - name: Track
+      - name: Album
+      - name: Artist
+      - name: Genre
+      - name: MediaType
+      - name: Employee

@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_invoice_line
+    columns:
+      - name: invoice_id
+        tests:
+          - relationships:
+              to: source('chinook', 'Invoice')
+              field: InvoiceId

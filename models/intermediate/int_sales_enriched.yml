@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: int_sales_enriched
+    description: "Modelo intermedio que integra invoice, customer y track con métricas base"
+
+    columns:
+      - name: invoice_line_id
+        description: "Clave primaria proveniente de InvoiceLine"
